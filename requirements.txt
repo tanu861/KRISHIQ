@@ -1,1 +1,6 @@
 streamlit
+pillow
+qiskit 
+qiskit-aer
+pandas
+pyserial
